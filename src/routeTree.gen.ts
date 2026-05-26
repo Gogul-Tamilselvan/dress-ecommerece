@@ -9,8 +9,50 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as WeddingRouteImport } from './routes/wedding'
+import { Route as SareesRouteImport } from './routes/sarees'
+import { Route as SalwarsRouteImport } from './routes/salwars'
+import { Route as PartyWearRouteImport } from './routes/party-wear'
+import { Route as NewArrivalsRouteImport } from './routes/new-arrivals'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as BridalRouteImport } from './routes/bridal'
 import { Route as IndexRouteImport } from './routes/index'
 
+const WeddingRoute = WeddingRouteImport.update({
+  id: '/wedding',
+  path: '/wedding',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SareesRoute = SareesRouteImport.update({
+  id: '/sarees',
+  path: '/sarees',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SalwarsRoute = SalwarsRouteImport.update({
+  id: '/salwars',
+  path: '/salwars',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PartyWearRoute = PartyWearRouteImport.update({
+  id: '/party-wear',
+  path: '/party-wear',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NewArrivalsRoute = NewArrivalsRouteImport.update({
+  id: '/new-arrivals',
+  path: '/new-arrivals',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BridalRoute = BridalRouteImport.update({
+  id: '/bridal',
+  path: '/bridal',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
@@ -19,28 +61,130 @@ const IndexRoute = IndexRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/bridal': typeof BridalRoute
+  '/contact': typeof ContactRoute
+  '/new-arrivals': typeof NewArrivalsRoute
+  '/party-wear': typeof PartyWearRoute
+  '/salwars': typeof SalwarsRoute
+  '/sarees': typeof SareesRoute
+  '/wedding': typeof WeddingRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/bridal': typeof BridalRoute
+  '/contact': typeof ContactRoute
+  '/new-arrivals': typeof NewArrivalsRoute
+  '/party-wear': typeof PartyWearRoute
+  '/salwars': typeof SalwarsRoute
+  '/sarees': typeof SareesRoute
+  '/wedding': typeof WeddingRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/bridal': typeof BridalRoute
+  '/contact': typeof ContactRoute
+  '/new-arrivals': typeof NewArrivalsRoute
+  '/party-wear': typeof PartyWearRoute
+  '/salwars': typeof SalwarsRoute
+  '/sarees': typeof SareesRoute
+  '/wedding': typeof WeddingRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/bridal'
+    | '/contact'
+    | '/new-arrivals'
+    | '/party-wear'
+    | '/salwars'
+    | '/sarees'
+    | '/wedding'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/bridal'
+    | '/contact'
+    | '/new-arrivals'
+    | '/party-wear'
+    | '/salwars'
+    | '/sarees'
+    | '/wedding'
+  id:
+    | '__root__'
+    | '/'
+    | '/bridal'
+    | '/contact'
+    | '/new-arrivals'
+    | '/party-wear'
+    | '/salwars'
+    | '/sarees'
+    | '/wedding'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  BridalRoute: typeof BridalRoute
+  ContactRoute: typeof ContactRoute
+  NewArrivalsRoute: typeof NewArrivalsRoute
+  PartyWearRoute: typeof PartyWearRoute
+  SalwarsRoute: typeof SalwarsRoute
+  SareesRoute: typeof SareesRoute
+  WeddingRoute: typeof WeddingRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/wedding': {
+      id: '/wedding'
+      path: '/wedding'
+      fullPath: '/wedding'
+      preLoaderRoute: typeof WeddingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sarees': {
+      id: '/sarees'
+      path: '/sarees'
+      fullPath: '/sarees'
+      preLoaderRoute: typeof SareesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/salwars': {
+      id: '/salwars'
+      path: '/salwars'
+      fullPath: '/salwars'
+      preLoaderRoute: typeof SalwarsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/party-wear': {
+      id: '/party-wear'
+      path: '/party-wear'
+      fullPath: '/party-wear'
+      preLoaderRoute: typeof PartyWearRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/new-arrivals': {
+      id: '/new-arrivals'
+      path: '/new-arrivals'
+      fullPath: '/new-arrivals'
+      preLoaderRoute: typeof NewArrivalsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/bridal': {
+      id: '/bridal'
+      path: '/bridal'
+      fullPath: '/bridal'
+      preLoaderRoute: typeof BridalRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/': {
       id: '/'
       path: '/'
@@ -53,17 +197,14 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  BridalRoute: BridalRoute,
+  ContactRoute: ContactRoute,
+  NewArrivalsRoute: NewArrivalsRoute,
+  PartyWearRoute: PartyWearRoute,
+  SalwarsRoute: SalwarsRoute,
+  SareesRoute: SareesRoute,
+  WeddingRoute: WeddingRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
   ._addFileTypes<FileRouteTypes>()
-
-import type { getRouter } from './router.tsx'
-import type { startInstance } from './start.ts'
-declare module '@tanstack/react-start' {
-  interface Register {
-    ssr: true
-    router: Awaited<ReturnType<typeof getRouter>>
-    config: Awaited<ReturnType<typeof startInstance.getOptions>>
-  }
-}

@@ -1,26 +1,34 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { Hero } from "@/components/sections/Hero";
+import { TrustFeatures } from "@/components/sections/TrustFeatures";
+import { CategoryGrid } from "@/components/sections/CategoryGrid";
+import { ProductShowcase } from "@/components/sections/ProductShowcase";
+import { FestiveBanner } from "@/components/sections/FestiveBanner";
+import { NewCollections } from "@/components/sections/NewCollections";
+import { RealLooks } from "@/components/sections/RealLooks";
+import { OccasionGrid } from "@/components/sections/OccasionGrid";
+import { WatchAndShop } from "@/components/sections/WatchAndShop";
+import { Testimonials } from "@/components/sections/Testimonials";
+import { Newsletter } from "@/components/sections/Newsletter";
 
 export const Route = createFileRoute("/")({
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. For sites with multiple pages (About, Services, Contact, etc.),
-// create separate route files (about.tsx, services.tsx, contact.tsx) — don't put all pages in this file.
-function PlaceholderIndex() {
-  return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
-  );
-}
-
 function Index() {
-  return <PlaceholderIndex />;
+  return (
+    <>
+      <Hero />
+      <TrustFeatures />
+      <CategoryGrid />
+      <ProductShowcase />
+      <FestiveBanner />
+      <NewCollections />
+      <RealLooks />
+      <OccasionGrid />
+      <WatchAndShop />
+      <Testimonials />
+      <Newsletter />
+    </>
+  );
 }
