@@ -1,6 +1,9 @@
 import { useEffect, useState } from "react";
-import { Link } from "@tanstack/react-router";
+import { Link, useNavigate } from "@tanstack/react-router";
 import { Search, Heart, ShoppingBag, User, Menu, X } from "lucide-react";
+import { useCart } from "@/store/cart";
+import { useAuth } from "@/store/auth";
+import logoImg from "@/assets/logo.png";
 
 const navLinks = [
   { label: "New Arrivals", to: "/new-arrivals" },
@@ -15,6 +18,9 @@ const navLinks = [
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const { count } = useCart();
+  const { isLoggedIn } = useAuth();
+  const navigate = useNavigate();
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 12);
@@ -45,13 +51,8 @@ export function Navbar() {
               <Menu size={22} />
             </button>
 
-            <Link to="/" className="flex items-baseline gap-2">
-              <span className="font-display text-3xl text-maroon leading-none">
-                Aarambh
-              </span>
-              <span className="hidden sm:inline text-[10px] tracking-[0.4em] uppercase text-gold">
-                Couture · Est. 1986
-              </span>
+            <Link to="/" className="flex items-center">
+              <img src={logoImg} alt="Aarambh" className="h-12 w-auto" />
             </Link>
 
             <nav className="hidden lg:flex items-center gap-7">
@@ -74,14 +75,24 @@ export function Navbar() {
               <button aria-label="Wishlist" className="p-2 hover:text-maroon hidden sm:block">
                 <Heart size={18} />
               </button>
-              <button aria-label="Account" className="p-2 hover:text-maroon hidden sm:block">
+              <button
+                aria-label="Account"
+                className="p-2 hover:text-maroon hidden sm:block"
+                onClick={() => navigate({ to: isLoggedIn ? "/account" : "/login" })}
+              >
                 <User size={18} />
               </button>
-              <button aria-label="Cart" className="p-2 hover:text-maroon relative">
+              <button
+                aria-label="Cart"
+                className="p-2 hover:text-maroon relative"
+                onClick={() => navigate({ to: "/cart" })}
+              >
                 <ShoppingBag size={18} />
-                <span className="absolute -top-0.5 -right-0.5 bg-maroon text-primary-foreground text-[10px] rounded-full w-4 h-4 flex items-center justify-center">
-                  2
-                </span>
+                {count > 0 && (
+                  <span className="absolute -top-0.5 -right-0.5 bg-maroon text-primary-foreground text-[10px] rounded-full w-4 h-4 flex items-center justify-center">
+                    {count > 9 ? "9+" : count}
+                  </span>
+                )}
               </button>
             </div>
           </div>
@@ -96,7 +107,9 @@ export function Navbar() {
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between mb-8">
-              <span className="font-display text-2xl text-maroon">Aarambh</span>
+              <Link to="/" onClick={() => setOpen(false)}>
+                <img src={logoImg} alt="Aarambh" className="h-10 w-auto" />
+              </Link>
               <button onClick={() => setOpen(false)} aria-label="Close menu">
                 <X size={20} />
               </button>
@@ -112,6 +125,25 @@ export function Navbar() {
                   {l.label}
                 </Link>
               ))}
+              <Link
+                to={isLoggedIn ? "/account" : "/login"}
+                className="py-3 border-b border-border text-sm tracking-[0.2em] uppercase text-foreground/80"
+                onClick={() => setOpen(false)}
+              >
+                {isLoggedIn ? "My Account" : "Login / Sign Up"}
+              </Link>
+              <Link
+                to="/cart"
+                className="py-3 border-b border-border text-sm tracking-[0.2em] uppercase text-foreground/80 flex items-center justify-between"
+                onClick={() => setOpen(false)}
+              >
+                Cart
+                {count > 0 && (
+                  <span className="bg-maroon text-primary-foreground text-[10px] rounded-full w-5 h-5 flex items-center justify-center">
+                    {count}
+                  </span>
+                )}
+              </Link>
             </nav>
           </aside>
         </div>

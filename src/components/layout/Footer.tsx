@@ -1,15 +1,15 @@
 import { Link } from "@tanstack/react-router";
 import { Instagram, Facebook, Youtube, Mail, MapPin, Phone } from "lucide-react";
+import logoImg from "@/assets/logo.png";
 
 export function Footer() {
   return (
     <footer className="bg-sand mt-24">
       <div className="mx-auto max-w-[1400px] px-6 lg:px-10 py-20 grid lg:grid-cols-12 gap-10">
         <div className="lg:col-span-4">
-          <div className="font-display text-4xl text-maroon">Aarambh</div>
-          <p className="text-[11px] tracking-[0.4em] uppercase text-gold mt-1">
-            Couture · Tamil Nadu
-          </p>
+          <Link to="/">
+            <img src={logoImg} alt="Aarambh" className="h-14 w-auto" />
+          </Link>
           <p className="text-sm text-foreground/70 mt-5 leading-relaxed max-w-xs">
             A four-decade-old atelier weaving heritage silks and modern silhouettes for
             the discerning Indian woman.
