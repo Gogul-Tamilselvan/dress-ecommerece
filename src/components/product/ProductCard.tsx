@@ -35,7 +35,7 @@ export function ProductCard({ product }: { product: Product }) {
                   ? "bg-maroon text-primary-foreground"
                   : product.badge === "New"
                   ? "bg-ivory text-maroon"
-                  : "bg-gold text-foreground"
+                  : "bg-green text-white"
               }`}
             >
               {product.badge}
@@ -75,10 +75,10 @@ export function ProductCard({ product }: { product: Product }) {
         </div>
 
         <div className="pt-4 px-1">
-          <p className="text-[10px] tracking-[0.32em] uppercase text-gold">{product.category}</p>
+          <p className="text-[10px] tracking-[0.32em] uppercase text-green">{product.category}</p>
           <h3 className="font-serif text-lg text-foreground mt-1 leading-snug">{product.name}</h3>
           <div className="flex items-center gap-1 mt-1.5 text-foreground/70">
-            <Star size={12} className="fill-gold text-gold" />
+            <Star size={12} className="fill-green text-green" />
             <span className="text-xs">{product.rating}</span>
             <span className="text-xs text-foreground/40">({product.reviews})</span>
           </div>

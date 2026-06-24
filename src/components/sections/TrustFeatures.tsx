@@ -13,7 +13,7 @@ export function TrustFeatures() {
       <div className="mx-auto max-w-[1400px] px-6 lg:px-10 grid grid-cols-2 md:grid-cols-4 gap-px bg-maroon/15">
         {items.map(({ icon: Icon, title, sub }) => (
           <div key={title} className="bg-ivory p-7 flex items-start gap-4">
-            <div className="w-12 h-12 rounded-full border border-gold/50 flex items-center justify-center text-gold shrink-0">
+            <div className="w-12 h-12 rounded-full border border-green/50 flex items-center justify-center text-green shrink-0">
               <Icon size={18} />
             </div>
             <div>

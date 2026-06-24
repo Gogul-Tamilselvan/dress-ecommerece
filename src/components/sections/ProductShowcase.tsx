@@ -31,7 +31,7 @@ export function ProductShowcase() {
           <SectionHeading
             align="left"
             eyebrow="Shop New Releases"
-            title="The Atelier's <em class='not-italic text-gold'>weekly</em> arrivals"
+            title="The Atelier's <em class='not-italic text-green'>weekly</em> arrivals"
           />
           <div className="flex flex-wrap gap-2">
             {tabs.map((t) => (

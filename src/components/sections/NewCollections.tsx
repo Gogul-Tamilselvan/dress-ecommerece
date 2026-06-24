@@ -18,7 +18,7 @@ export function NewCollections() {
       <div className="mx-auto max-w-[1400px] px-6 lg:px-10">
         <SectionHeading
           eyebrow="The Collections"
-          title="Four worlds, <em class='not-italic text-gold'>one</em> couture house"
+          title="Four worlds, <em class='not-italic text-green'>one</em> couture house"
         />
         <div className="mt-14 grid lg:grid-cols-12 gap-5">
           {collections.map((c) => (
@@ -35,9 +35,9 @@ export function NewCollections() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-foreground/70 via-foreground/10 to-transparent" />
               <div className="absolute bottom-6 left-6 right-6 text-primary-foreground">
-                <p className="text-[10px] tracking-[0.32em] uppercase text-gold">{c.line}</p>
+                <p className="text-[10px] tracking-[0.32em] uppercase text-green">{c.line}</p>
                 <h3 className="font-display text-3xl md:text-4xl mt-2">{c.name}</h3>
-                <span className="inline-block mt-3 text-[11px] tracking-[0.32em] uppercase border-b border-gold pb-1 opacity-0 translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 transition-all">
+                <span className="inline-block mt-3 text-[11px] tracking-[0.32em] uppercase border-b border-green pb-1 opacity-0 translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 transition-all">
                   Discover →
                 </span>
               </div>

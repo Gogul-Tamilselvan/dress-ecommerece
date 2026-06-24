@@ -55,7 +55,7 @@ function CartPage() {
                     />
                   </Link>
                   <div className="flex-1 min-w-0">
-                    <p className="text-[10px] tracking-[0.3em] uppercase text-gold">{product.category}</p>
+                    <p className="text-[10px] tracking-[0.3em] uppercase text-green">{product.category}</p>
                     <Link to="/product/$id" params={{ id: product.id }}>
                       <h3 className="font-serif text-base sm:text-lg text-foreground mt-0.5 leading-snug hover:text-maroon transition-colors line-clamp-2">
                         {product.name}

@@ -50,7 +50,7 @@ export const products: Product[] = [
     rating: 4.9,
     reviews: 214,
     badge: "Bestseller",
-    description: "Pure mulberry silk with hand-woven gold zari temple border.",
+    description: "Pure mulberry silk with hand-woven green zari temple border.",
   },
   {
     id: "p2",
@@ -63,7 +63,7 @@ export const products: Product[] = [
     rating: 4.8,
     reviews: 132,
     badge: "New",
-    description: "Georgette flow with rose-gold dori embroidery and net dupatta.",
+    description: "Georgette flow with rose-green dori embroidery and net dupatta.",
   },
   {
     id: "p3",
@@ -75,7 +75,7 @@ export const products: Product[] = [
     colors: ["#7a1a2e", "#1c3a25", "#1f2235"],
     rating: 4.7,
     reviews: 89,
-    description: "Rayon kurti with intricate antique gold print yoke detail.",
+    description: "Rayon kurti with intricate antique green print yoke detail.",
   },
   {
     id: "p4",
@@ -92,7 +92,7 @@ export const products: Product[] = [
   },
   {
     id: "p5",
-    name: "Aurelia Rose-Gold Gown",
+    name: "Aurelia Rose-green Gown",
     category: "Party Wear Gowns",
     price: 12500,
     originalPrice: 15999,
@@ -162,7 +162,7 @@ export const products: Product[] = [
     colors: ["#5a1a5d", "#7a1a2e", "#1c3a25"],
     rating: 4.9,
     reviews: 38,
-    description: "Temple-motif Kanchipuram with broad gold mayil chakram pallu.",
+    description: "Temple-motif Kanchipuram with broad green mayil chakram pallu.",
   },
   {
     id: "p11",
@@ -212,7 +212,7 @@ export const products: Product[] = [
     rating: 4.7,
     reviews: 102,
     badge: "Sale",
-    description: "Lightweight silk with gold contrast border — festive favourite.",
+    description: "Lightweight silk with green contrast border — festive favourite.",
   },
 ];
 

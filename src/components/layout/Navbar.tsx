@@ -33,7 +33,7 @@ export function Navbar() {
     <>
       {/* announcement strip */}
       <div className="bg-maroon text-primary-foreground text-[11px] tracking-[0.32em] uppercase text-center py-2">
-        Free shipping across India · Festive Edit Live · Use code <span className="text-gold">UTSAV30</span>
+        Free shipping across India · Festive Edit Live · Use code <span className="text-green">UTSAV30</span>
       </div>
 
       <header

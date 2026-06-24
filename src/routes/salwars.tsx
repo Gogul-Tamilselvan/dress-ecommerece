@@ -20,7 +20,7 @@ function Page() {
     <>
       <PageHeader
         eyebrow="The Salwar Edit"
-        title="Soft silhouettes, <em class='not-italic text-gold'>storied</em> craft"
+        title="Soft silhouettes, <em class='not-italic text-green'>storied</em> craft"
         subtitle="Designer salwars and kurti sets — built for celebrations, sized for ease."
         image={img}
       />

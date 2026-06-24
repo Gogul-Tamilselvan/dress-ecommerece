@@ -23,7 +23,7 @@ function Page() {
     <>
       <PageHeader
         eyebrow="The Atelier"
-        title="Come, be <em class='not-italic text-gold'>draped</em>"
+        title="Come, be <em class='not-italic text-green'>draped</em>"
         subtitle="Walk-ins welcome. Bridal consultations by appointment."
         image={img}
       />
@@ -37,11 +37,11 @@ function Page() {
               { icon: Clock, label: "Hours", value: "Mon–Sat · 10:30 am to 8:30 pm" },
             ].map(({ icon: Icon, label, value }) => (
               <div key={label} className="flex gap-5 items-start">
-                <div className="w-12 h-12 rounded-full border border-gold/50 flex items-center justify-center text-gold shrink-0">
+                <div className="w-12 h-12 rounded-full border border-green/50 flex items-center justify-center text-green shrink-0">
                   <Icon size={18} />
                 </div>
                 <div>
-                  <p className="text-[10px] tracking-[0.32em] uppercase text-gold">{label}</p>
+                  <p className="text-[10px] tracking-[0.32em] uppercase text-green">{label}</p>
                   <p className="font-serif text-xl text-foreground mt-1.5">{value}</p>
                 </div>
               </div>

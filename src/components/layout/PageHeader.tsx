@@ -15,7 +15,7 @@ export function PageHeader({
         <img src={image} alt="" className="absolute inset-0 w-full h-full object-cover" />
         <div className="absolute inset-0 bg-foreground/45" />
         <div className="relative h-full flex flex-col items-center justify-center text-center text-primary-foreground px-6">
-          <span className="text-[11px] tracking-[0.4em] uppercase text-gold">{eyebrow}</span>
+          <span className="text-[11px] tracking-[0.4em] uppercase text-green">{eyebrow}</span>
           <h1
             className="font-display text-5xl md:text-7xl mt-5 leading-[1] max-w-3xl"
             dangerouslySetInnerHTML={{ __html: title }}

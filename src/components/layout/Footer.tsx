@@ -53,9 +53,9 @@ export function Footer() {
         <div className="lg:col-span-4">
           <h4 className="text-[11px] tracking-[0.32em] uppercase text-maroon">Flagship Store</h4>
           <ul className="mt-5 space-y-3 text-sm text-foreground/70">
-            <li className="flex gap-3"><MapPin size={15} className="mt-0.5 text-gold shrink-0" /> 24, Cathedral Road, Chennai 600086</li>
-            <li className="flex gap-3"><Phone size={15} className="mt-0.5 text-gold shrink-0" /> +91 44 4500 1986</li>
-            <li className="flex gap-3"><Mail size={15} className="mt-0.5 text-gold shrink-0" /> atelier@aarambh.in</li>
+            <li className="flex gap-3"><MapPin size={15} className="mt-0.5 text-green shrink-0" /> 24, Cathedral Road, Chennai 600086</li>
+            <li className="flex gap-3"><Phone size={15} className="mt-0.5 text-green shrink-0" /> +91 44 4500 1986</li>
+            <li className="flex gap-3"><Mail size={15} className="mt-0.5 text-green shrink-0" /> atelier@aarambh.in</li>
           </ul>
           <div className="mt-6 flex gap-2 flex-wrap">
             {["VISA", "MasterCard", "UPI", "RuPay", "AmEx"].map((p) => (

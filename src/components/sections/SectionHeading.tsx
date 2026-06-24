@@ -11,7 +11,7 @@ export function SectionHeading({
 }) {
   return (
     <div className={`max-w-2xl ${align === "center" ? "mx-auto text-center" : ""}`}>
-      {eyebrow && <span className="divider-gold">{eyebrow}</span>}
+      {eyebrow && <span className="divider-green">{eyebrow}</span>}
       <h2
         className="font-display text-4xl md:text-5xl text-maroon mt-5 leading-tight"
         dangerouslySetInnerHTML={{ __html: title }}

@@ -10,9 +10,9 @@ export function Newsletter() {
       <img src={bg} alt="" loading="lazy" className="absolute inset-0 w-full h-full object-cover" />
       <div className="absolute inset-0 bg-foreground/60" />
       <div className="relative mx-auto max-w-2xl px-6 text-center text-primary-foreground">
-        <span className="divider-gold !text-gold">Join Aarambh</span>
+        <span className="divider-green !text-green">Join Aarambh</span>
         <h2 className="font-display text-5xl md:text-6xl mt-6 leading-[1]">
-          Join our fashion <em className="not-italic text-gold">community</em>
+          Join our fashion <em className="not-italic text-green">community</em>
         </h2>
         <p className="mt-5 text-primary-foreground/80">
           Be first to the festive drops, atelier dispatches, and bridal previews — once a fortnight, beautifully written.
@@ -33,11 +33,11 @@ export function Newsletter() {
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             placeholder="your@email.com"
-            className="flex-1 bg-ivory/10 backdrop-blur border border-ivory/30 px-5 py-4 text-sm text-primary-foreground placeholder:text-primary-foreground/50 rounded-sm focus:outline-none focus:border-gold"
+            className="flex-1 bg-ivory/10 backdrop-blur border border-ivory/30 px-5 py-4 text-sm text-primary-foreground placeholder:text-primary-foreground/50 rounded-sm focus:outline-none focus:border-green"
           />
           <button
             type="submit"
-            className="bg-gold text-foreground px-6 py-4 text-[11px] tracking-[0.32em] uppercase rounded-sm hover:bg-ivory transition-colors inline-flex items-center justify-center gap-2"
+            className="bg-green text-foreground px-6 py-4 text-[11px] tracking-[0.32em] uppercase rounded-sm hover:bg-ivory transition-colors inline-flex items-center justify-center gap-2"
           >
             Subscribe <ArrowRight size={14} />
           </button>

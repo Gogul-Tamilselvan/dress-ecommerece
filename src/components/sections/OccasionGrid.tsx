@@ -22,7 +22,7 @@ export function OccasionGrid() {
       <div className="mx-auto max-w-[1400px] px-6 lg:px-10">
         <SectionHeading
           eyebrow="Dress the Moment"
-          title="An <em class='not-italic text-gold'>occasion</em> for every weave"
+          title="An <em class='not-italic text-green'>occasion</em> for every weave"
         />
         <div className="grid grid-cols-2 md:grid-cols-3 gap-5 mt-14">
           {occasions.map((o) => (
@@ -35,7 +35,7 @@ export function OccasionGrid() {
               />
               <div className="absolute inset-0 bg-foreground/30 group-hover:bg-foreground/50 transition-colors" />
               <div className="absolute inset-0 flex flex-col items-center justify-center text-primary-foreground">
-                <span className="text-[10px] tracking-[0.4em] uppercase text-gold">Occasion</span>
+                <span className="text-[10px] tracking-[0.4em] uppercase text-green">Occasion</span>
                 <h3 className="font-display text-3xl md:text-4xl mt-2">{o.name}</h3>
               </div>
             </Link>

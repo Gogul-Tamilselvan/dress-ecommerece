@@ -20,7 +20,7 @@ function Page() {
     <>
       <PageHeader
         eyebrow="Fresh from the loom"
-        title="New <em class='not-italic text-gold'>arrivals</em>"
+        title="New <em class='not-italic text-green'>arrivals</em>"
         subtitle="The atelier's weekly drop — pieces ship in small, considered batches."
         image={img}
       />

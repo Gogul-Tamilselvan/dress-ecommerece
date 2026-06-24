@@ -20,7 +20,7 @@ function Page() {
     <>
       <PageHeader
         eyebrow="After Hours"
-        title="Evening wear, <em class='not-italic text-gold'>cinematic</em>"
+        title="Evening wear, <em class='not-italic text-green'>cinematic</em>"
         subtitle="Cocktails, sangeets, gallery openings. Modern silhouettes with old-world craft."
         image={img}
       />

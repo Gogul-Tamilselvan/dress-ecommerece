@@ -22,7 +22,7 @@ export function WatchAndShop() {
       <div className="mx-auto max-w-[1400px] px-6 lg:px-10">
         <SectionHeading
           eyebrow="Watch & Shop"
-          title="Style stories, <em class='not-italic text-gold'>shoppable</em>"
+          title="Style stories, <em class='not-italic text-green'>shoppable</em>"
         />
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3 mt-14">
           {reels.map((r) => (
@@ -38,7 +38,7 @@ export function WatchAndShop() {
                 <Play size={14} className="fill-current" />
               </div>
               <div className="absolute bottom-3 left-3 right-3 text-primary-foreground">
-                <p className="text-[10px] tracking-[0.32em] uppercase text-gold">{r.handle}</p>
+                <p className="text-[10px] tracking-[0.32em] uppercase text-green">{r.handle}</p>
                 <p className="text-xs mt-1 leading-snug">{r.caption}</p>
               </div>
               <button

@@ -32,7 +32,7 @@ function OrderSuccessPage() {
           </div>
         </div>
 
-        <span className="text-[11px] tracking-[0.4em] uppercase text-gold">Order Confirmed</span>
+        <span className="text-[11px] tracking-[0.4em] uppercase text-green">Order Confirmed</span>
         <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl text-foreground mt-3 leading-tight">
           Thank you for your order!
         </h1>
@@ -83,7 +83,7 @@ function OrderSuccessPage() {
             {/* Delivery address */}
             <div className="mt-3 bg-white rounded-sm shadow-soft p-4 sm:p-5 text-left">
               <div className="flex items-center gap-2 mb-2.5">
-                <MapPin size={14} className="text-gold shrink-0" />
+                <MapPin size={14} className="text-green shrink-0" />
                 <p className="text-[11px] tracking-[0.28em] uppercase text-foreground/60">Delivery Address</p>
               </div>
               <p className="text-sm text-foreground/80">

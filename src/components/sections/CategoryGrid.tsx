@@ -27,7 +27,7 @@ export function CategoryGrid() {
       <div className="mx-auto max-w-[1400px] px-6 lg:px-10">
         <SectionHeading
           eyebrow="Shop by Edit"
-          title="Eight ways to drape <em class='not-italic text-gold'>Aarambh</em>"
+          title="Eight ways to drape <em class='not-italic text-green'>Aarambh</em>"
           subtitle="From the heirloom Kanchipuram to the contemporary indo-western — every silhouette is hand-finished."
         />
         <div className="grid grid-cols-2 md:grid-cols-4 gap-5 mt-14">
@@ -43,7 +43,7 @@ export function CategoryGrid() {
                 <div className="absolute inset-0 gradient-fade-bottom" />
                 <div className="absolute bottom-4 left-4 right-4 text-primary-foreground">
                   <p className="font-serif text-lg leading-tight">{c.name}</p>
-                  <p className="text-[10px] tracking-[0.3em] uppercase text-gold mt-1 opacity-0 group-hover:opacity-100 transition-opacity">
+                  <p className="text-[10px] tracking-[0.3em] uppercase text-green mt-1 opacity-0 group-hover:opacity-100 transition-opacity">
                     Explore →
                   </p>
                 </div>

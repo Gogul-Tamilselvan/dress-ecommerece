@@ -81,7 +81,7 @@ function ProductDetail() {
                     ? "bg-maroon text-primary-foreground"
                     : product.badge === "New"
                     ? "bg-ivory text-maroon border border-maroon/20"
-                    : "bg-gold text-foreground"
+                    : "bg-green text-white"
                 }`}
               >
                 {product.badge}
@@ -91,7 +91,7 @@ function ProductDetail() {
 
           {/* Details */}
           <div className="flex flex-col">
-            <p className="text-[11px] tracking-[0.38em] uppercase text-gold">{product.category}</p>
+            <p className="text-[11px] tracking-[0.38em] uppercase text-green">{product.category}</p>
             <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl text-foreground mt-2 leading-tight">
               {product.name}
             </h1>
@@ -103,7 +103,7 @@ function ProductDetail() {
                   <Star
                     key={i}
                     size={13}
-                    className={i < Math.round(product.rating) ? "fill-gold text-gold" : "text-foreground/20"}
+                    className={i < Math.round(product.rating) ? "fill-green text-green" : "text-foreground/20"}
                   />
                 ))}
               </div>
@@ -220,7 +220,7 @@ function ProductDetail() {
                 { icon: Shield, label: "Authentic", sub: "100% genuine" },
               ].map(({ icon: Icon, label, sub }) => (
                 <div key={label} className="flex flex-col items-center text-center gap-1.5">
-                  <Icon size={17} className="text-gold" />
+                  <Icon size={17} className="text-green" />
                   <p className="text-[11px] font-medium text-foreground/80 leading-tight">{label}</p>
                   <p className="text-[10px] text-foreground/50 hidden sm:block">{sub}</p>
                 </div>

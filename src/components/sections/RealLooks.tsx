@@ -17,7 +17,7 @@ export function RealLooks() {
       <div className="mx-auto max-w-[1400px] px-6 lg:px-10">
         <SectionHeading
           eyebrow="Worn by you"
-          title="Real looks, <em class='not-italic text-gold'>real</em> stories"
+          title="Real looks, <em class='not-italic text-green'>real</em> stories"
           subtitle="Tagged from across India — share yours with #DrapedInAarambh."
         />
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-5 mt-14">
@@ -36,7 +36,7 @@ export function RealLooks() {
               />
               <figcaption className="absolute bottom-0 inset-x-0 p-4 bg-gradient-to-t from-foreground/75 to-transparent text-primary-foreground">
                 <p className="font-serif text-base">{l.name}</p>
-                <p className="text-[11px] tracking-[0.28em] uppercase text-gold mt-0.5">{l.price}</p>
+                <p className="text-[11px] tracking-[0.28em] uppercase text-green mt-0.5">{l.price}</p>
               </figcaption>
             </figure>
           ))}

@@ -40,7 +40,7 @@ function AccountPage() {
         {/* Header */}
         <div className="flex items-start sm:items-center justify-between mb-7 sm:mb-10 gap-3">
           <div>
-            <span className="text-[11px] tracking-[0.38em] uppercase text-gold">My Account</span>
+            <span className="text-[11px] tracking-[0.38em] uppercase text-green">My Account</span>
             <h1 className="font-display text-3xl sm:text-4xl text-foreground mt-1">
               Welcome, {user!.name.split(" ")[0]}
             </h1>
@@ -283,7 +283,7 @@ function AddressesTab() {
       {user!.addresses.map((addr) => (
         <div key={addr.id} className="bg-white rounded-sm shadow-soft p-4 sm:p-5 flex items-start justify-between gap-3">
           <div className="min-w-0">
-            <p className="text-[10px] tracking-[0.28em] uppercase text-gold mb-1">{addr.label}</p>
+            <p className="text-[10px] tracking-[0.28em] uppercase text-green mb-1">{addr.label}</p>
             <p className="text-sm text-foreground">{addr.line1}{addr.line2 ? `, ${addr.line2}` : ""}</p>
             <p className="text-sm text-foreground/70">{addr.city}, {addr.state} – {addr.pincode}</p>
           </div>

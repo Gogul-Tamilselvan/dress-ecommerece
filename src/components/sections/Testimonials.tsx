@@ -31,12 +31,12 @@ export function Testimonials() {
       <div className="mx-auto max-w-[1400px] px-6 lg:px-10">
         <SectionHeading
           eyebrow="From our Sisters"
-          title="Words from <em class='not-italic text-gold'>brides &amp; muses</em>"
+          title="Words from <em class='not-italic text-green'>brides &amp; muses</em>"
         />
         <div className="grid md:grid-cols-3 gap-6 mt-14">
           {items.map((t) => (
             <figure key={t.name} className="bg-ivory p-8 rounded-sm shadow-soft flex flex-col">
-              <Quote size={22} className="text-gold" />
+              <Quote size={22} className="text-green" />
               <blockquote className="font-serif text-lg text-foreground/85 leading-relaxed mt-4">
                 "{t.text}"
               </blockquote>
@@ -48,7 +48,7 @@ export function Testimonials() {
                 </div>
                 <div className="ml-auto flex">
                   {Array.from({ length: 5 }).map((_, i) => (
-                    <Star key={i} size={12} className="fill-gold text-gold" />
+                    <Star key={i} size={12} className="fill-green text-green" />
                   ))}
                 </div>
               </div>

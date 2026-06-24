@@ -20,7 +20,7 @@ function Page() {
     <>
       <PageHeader
         eyebrow="The Bridal Atelier"
-        title="For the <em class='not-italic text-gold'>most worn</em> day of your life"
+        title="For the <em class='not-italic text-green'>most worn</em> day of your life"
         subtitle="Booked by appointment, finished by hand. Our bridal silks are stitched, embroidered and signed in our Chennai atelier."
         image={img}
       />

@@ -20,7 +20,7 @@ function Page() {
     <>
       <PageHeader
         eyebrow="The Wedding Week"
-        title="Seven days, <em class='not-italic text-gold'>seven</em> drapes"
+        title="Seven days, <em class='not-italic text-green'>seven</em> drapes"
         subtitle="From mehendi to reception — a wardrobe curated for every ceremony."
         image={img}
       />

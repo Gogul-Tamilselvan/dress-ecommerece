@@ -20,7 +20,7 @@ function Page() {
     <>
       <PageHeader
         eyebrow="The Saree House"
-        title="Six yards of <em class='not-italic text-gold'>heritage</em>"
+        title="Six yards of <em class='not-italic text-green'>heritage</em>"
         subtitle="From Kanchipuram silks to hand-loom Chettinad cottons — the weaves that define a Tamil Nadu wardrobe."
         image={img}
       />
