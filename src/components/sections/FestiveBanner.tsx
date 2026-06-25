@@ -8,7 +8,7 @@ export function FestiveBanner() {
         src={festive}
         alt="Festive collection — Indian women in coordinated ethnic wear"
         loading="lazy"
-        className="absolute inset-0 w-full h-full object-cover"
+        className="absolute inset-0 w-full h-full object-cover object-[center_35%]"
       />
       <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/40 to-transparent" />
       

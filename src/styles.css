@@ -68,9 +68,9 @@
   --color-rose-green: var(--rose-green);
   --color-ivory: var(--ivory);
   --color-sand: var(--sand);
-  --font-display: "Outfit", sans-serif;
-  --font-serif: "Outfit", sans-serif;
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Playfair Display", serif;
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
 }
 
 :root {

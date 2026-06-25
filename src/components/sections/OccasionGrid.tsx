@@ -31,7 +31,7 @@ export function OccasionGrid() {
                 src={o.img}
                 alt={o.name}
                 loading="lazy"
-                className="absolute inset-0 w-full h-full object-cover transition-transform duration-[1000ms] group-hover:scale-[1.05]"
+                className="absolute inset-0 w-full h-full object-cover object-top transition-transform duration-[1000ms] group-hover:scale-[1.05]"
               />
               <div className="absolute inset-0 bg-foreground/30 group-hover:bg-foreground/50 transition-colors" />
               <div className="absolute inset-0 flex flex-col items-center justify-center text-primary-foreground">
